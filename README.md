@@ -6,7 +6,7 @@ Put a live, realistic 3D avatar on your web page that talks with visitors by voi
 
 You need Node 18 or newer and a free Selvia AI account. The free plan includes 60 minutes a month (up to 5 minutes per call).
 
-1. In the Selvia AI console, open **API keys** and create a key with the **read** and **sessions** permissions.
+1. Open [API keys in the Selvia AI console](https://console.selviaai.com/dashboard/developers) and create a key with the **read** and **sessions** permissions.
 2. Run:
 
 ```bash
@@ -43,6 +43,7 @@ The **Send** box shows one more trick: `POST /v1/sessions/{id}/context` tells th
 
 ## Next steps
 
+- [Selvia AI API docs](https://selviaai.com/docs/api/quickstart): sessions, messages, tools, hooks and render mode.
 - [`python-quickstart`](https://github.com/selvia-ai/python-quickstart): the same flow from Python.
 - [`react-demo`](https://github.com/selvia-ai/react-demo): a reusable `<SelviaAvatar />` component.
 - [`mcp-examples`](https://github.com/selvia-ai/mcp-examples): build and change avatars by chatting with Claude, ChatGPT or Cursor.
