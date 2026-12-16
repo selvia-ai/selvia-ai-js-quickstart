@@ -1,0 +1,14 @@
+{
+  "name": "selvia-ai-js-quickstart",
+  "version": "1.0.0",
+  "description": "Put a live 3D talking Selvia AI avatar on a web page with plain JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["selvia-ai", "ai-avatar", "3d-avatar", "voice-ai", "conversational-ai", "website-assistant"],
+  "license": "MIT"
+}
