@@ -2,13 +2,11 @@
 
 Put a live, realistic 3D avatar on your web page that talks with visitors by voice. Plain Node and one HTML file, no dependencies.
 
-<!-- Demo GIF or screenshot goes here, for example: ![A Selvia AI avatar talking with a visitor](docs/demo.gif) -->
-
-
 https://github.com/user-attachments/assets/4350ee41-eea6-450f-b289-fb1470508f18
 
+[![Watch a Selvia AI avatar guide a visitor around a website](https://img.youtube.com/vi/wt56vGtWegA/hqdefault.jpg)](https://www.youtube.com/watch?v=wt56vGtWegA)
 
-<!-- 60-second demo video link goes here -->
+*Watch the full demo on YouTube: a Selvia AI avatar guiding a visitor around a website.*
 
 ## Run it in 30 seconds
 
